@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "api/count-rows.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/count-filtered-rows.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/sum-recaudacion.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/get-chart-data.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/get-region-data.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/get-revenue-by-day.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/get-last-records.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/get-product-counts.js": {
+      "includeFiles": "api/credentials.json"
+    },
+    "api/search-by-dni.js": {
+      "includeFiles": "api/credentials.json"
+    }
+  }
+}
